@@ -1,0 +1,14 @@
+2025-08-20 14:17:11,234 | INFO | Connected to ETHEREUM node via https://eth-mainnet.g.alchemy.com/v2/lODskdGOFTWczJXnbIz42
+2025-08-20 14:17:11,986 | INFO | Connected to BSC node via https://bsc-dataseed.binance.org/
+2025-08-20 14:17:12,007 | INFO | Starting arbitrage monitor...
+2025-08-20 14:17:12,828 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:17:13,827 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:17:14,806 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:17:14,807 | WARNING | Could not fetch price for WETH/USDT on ethereum
+2025-08-20 14:40:46,339 | INFO | Connected to ETHEREUM node via https://eth-mainnet.g.alchemy.com/v2/lODskdGOFTWczJXnbIz42
+2025-08-20 14:40:46,936 | INFO | Connected to BSC node via https://bsc-dataseed.binance.org/
+2025-08-20 14:40:46,938 | INFO | Starting arbitrage monitor...
+2025-08-20 14:40:47,748 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:40:48,625 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:40:49,448 | ERROR | Unexpected error in get_amount_out: Could not transact with/call contract function, is contract deployed correctly and chain synced?
+2025-08-20 14:40:49,449 | WARNING | Could not fetch price for WETH/USDT on ethereum
